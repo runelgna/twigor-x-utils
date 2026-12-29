@@ -26,7 +26,7 @@ jobs:
       - run: npm test
 
   python:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # newer images no longer offer Python 3.9
     strategy:
       matrix:
         python: ["3.9", "3.12", "3.14"]
