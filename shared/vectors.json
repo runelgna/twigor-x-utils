@@ -1,0 +1,3277 @@
+[
+ {
+  "text": "hello",
+  "length": 5,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "world",
+  "length": 5,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "—",
+  "length": 1,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "“quoted”",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "it’s",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "日本語",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "한국어",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "😀",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👍🏽",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🇹🇷",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "1️⃣",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "❤️",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#️⃣",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://a.com.",
+  "length": 24,
+  "urls": [
+   "https://a.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://example.com/a_(b)?x=1&y=2,",
+  "length": 24,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "twigor.com/tools/",
+  "length": 23,
+  "urls": [
+   "twigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "example.co",
+  "length": 23,
+  "urls": [
+   "example.co"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.io/x",
+  "length": 23,
+  "urls": [
+   "foo.io/x"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "www.site.org",
+  "length": 23,
+  "urls": [
+   "www.site.org"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a@b.com",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user",
+  "length": 5,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "@user_name_1",
+  "length": 12,
+  "urls": [],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": ".@bob",
+  "length": 5,
+  "urls": [],
+  "mentions": [
+   "bob"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "#tag",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "tag"
+  ]
+ },
+ {
+  "text": "#1",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1a",
+  "length": 3,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "1a"
+  ]
+ },
+ {
+  "text": "#Türkçe",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "Türkçe"
+  ]
+ },
+ {
+  "text": "##x",
+  "length": 3,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "a#b",
+  "length": 3,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "&#39",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "(https://x.com/a/status/1)",
+  "length": 25,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "http://localhost:3000",
+  "length": 21,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://sub.my-site.co.uk/p?q=1#frag!",
+  "length": 24,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "file.txt",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "v1.2.3",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "U.S.A",
+  "length": 5,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "e.g.",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "node.js",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "…",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n",
+  "length": 1,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n\n",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "é",
+  "length": 1,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "ığüşöç",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "مرحبا",
+  "length": 5,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "Привет",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://x.com",
+  "length": 23,
+  "urls": [
+   "https://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com-bar",
+  "length": 11,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "-foo.com",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "_foo.com",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com,bar",
+  "length": 27,
+  "urls": [
+   "foo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "$TSLA",
+  "length": 5,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "test.com/a/b.",
+  "length": 24,
+  "urls": [
+   "test.com/a/b"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://t.co/AbC123",
+  "length": 23,
+  "urls": [
+   "https://t.co/AbC123"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a/b.com",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "★",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "™",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "©",
+  "length": 1,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "①",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧https://x.com",
+  "length": 25,
+  "urls": [
+   "https://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "❤️.@bobit’sfoo.io/x",
+  "length": 33,
+  "urls": [
+   "sfoo.io/x"
+  ],
+  "mentions": [
+   "bobit"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "👍🏽a/b.com",
+  "length": 9,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user_name_1#1a",
+  "length": 15,
+  "urls": [],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "twigor.com/tools/مرحبا_foo.comhttps://x.com",
+  "length": 49,
+  "urls": [
+   "twigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "hello“quoted”",
+  "length": 13,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "it’sПривет",
+  "length": 10,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "…Привет\n\n#️⃣",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "❤️world",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a/b.comhttps://a.com.www.site.org©",
+  "length": 34,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧日本語",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "Привет@user_name_1",
+  "length": 18,
+  "urls": [],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com-barığüşöç©#tagexample.coit’s",
+  "length": 36,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "tagexample"
+  ]
+ },
+ {
+  "text": "http://localhost:3000…it’s ™“quoted”v1.2.3",
+  "length": 44,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n👍🏽node.js—-foo.comnode.js",
+  "length": 26,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧e.g.",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "1️⃣file.txt",
+  "length": 10,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "ığüşöçhelloa#b👨‍👩‍👧a@b.comwww.site.org",
+  "length": 35,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "http://localhost:3000twigor.com/tools/##xé",
+  "length": 40,
+  "urls": [
+   "3000twigor.com/tools/##xé"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "http://localhost:3000a@b.comhttps://sub.my-site.co.uk/p?q=1#frag!-foo.com",
+  "length": 73,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "©a#bhttp://localhost:3000©",
+  "length": 26,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "—e.g.U.S.Aexample.cohttps://a.com.node.js",
+  "length": 41,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "it’s#Türkçehttps://x.comé",
+  "length": 25,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "www.site.org\n",
+  "length": 24,
+  "urls": [
+   "www.site.org"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "😀$TSLA#1한국어(https://x.com/a/status/1)https://x.com",
+  "length": 63,
+  "urls": [
+   "https://x.com/a/status/1",
+   "https://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "™https://x.com",
+  "length": 25,
+  "urls": [
+   "https://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "—&#39world&#39",
+  "length": 14,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "e.g.e.g.",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://sub.my-site.co.uk/p?q=1#frag!worldfoo.com-bar\nПриветПривет",
+  "length": 36,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag!worldfoo.com-bar"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧 ❤️.@bobfile.txt",
+  "length": 18,
+  "urls": [],
+  "mentions": [
+   "bobfile"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "##x…“quoted”world@toolongusername123U.S.A",
+  "length": 42,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "🇹🇷😀a@b.com$TSLA",
+  "length": 16,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "(https://x.com/a/status/1)❤️#️⃣https://sub.my-site.co.uk/p?q=1#frag!",
+  "length": 53,
+  "urls": [
+   "https://x.com/a/status/1",
+   "https://sub.my-site.co.uk/p?q=1#frag"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "$TSLAhttp://localhost:3000",
+  "length": 26,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "twigor.com/tools/“quoted”①مرحبا",
+  "length": 38,
+  "urls": [
+   "twigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "it’stwigor.com/tools/",
+  "length": 26,
+  "urls": [
+   "stwigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#️⃣#Türkçe#1afoo.io/x😀.@bob",
+  "length": 27,
+  "urls": [],
+  "mentions": [
+   "bob"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "node.jsfoo.io/x™…#1afoo.com-bar",
+  "length": 41,
+  "urls": [
+   "node.jsfoo.io/x"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "1afoo"
+  ]
+ },
+ {
+  "text": "http://localhost:3000foo.io/x#Türkçe한국어twigor.com/tools/a@b.com",
+  "length": 69,
+  "urls": [
+   "3000foo.io/x#Türkçe",
+   "twigor.com/tools/a@b.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "www.site.org😀a#bwww.site.org",
+  "length": 40,
+  "urls": [
+   "www.site.org"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "test.com/a/b.#1a.@boba/b.comhello@user",
+  "length": 23,
+  "urls": [
+   "test.com/a/b.#1a.@boba/b.comhello@user"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a#bit’shttps://t.co/AbC123foo.io/x",
+  "length": 34,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1©",
+  "length": 3,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n\nhttps://example.com/a_(b)?x=1&y=2,foo.com-barhttps://sub.my-site.co.uk/p?q=1#frag!@userU.S.A",
+  "length": 25,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2,foo.com-barhttps://sub.my-site.co.uk/p?q=1#frag!@userU.S.A"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "한국어foo.com,bar@user_name_1@user",
+  "length": 50,
+  "urls": [
+   "foo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.io/xПривет",
+  "length": 23,
+  "urls": [
+   "foo.io/xПривет"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://a.com.https://x.com",
+  "length": 47,
+  "urls": [
+   "https://a.com",
+   "https://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#Türkçe😀file.txt$TSLA",
+  "length": 22,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "Türkçe"
+  ]
+ },
+ {
+  "text": "e.g.👨‍👩‍👧",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user_name_1👍🏽",
+  "length": 14,
+  "urls": [],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "#Türkçe@user_name_1https://t.co/AbC123🇹🇷foo.com-barhttp://localhost:3000",
+  "length": 72,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "Türkçe"
+  ]
+ },
+ {
+  "text": "éhttps://example.com/a_(b)?x=1&y=2,ığüşöç😀❤️™",
+  "length": 37,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "file.txtU.S.A_foo.comworld",
+  "length": 26,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com-bar★",
+  "length": 13,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "한국어worlde.g.#1a👨‍👩‍👧\n\n",
+  "length": 22,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "1a"
+  ]
+ },
+ {
+  "text": "#1a#Türkçe#Türkçe1️⃣…ığüşöç",
+  "length": 27,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "##x(https://x.com/a/status/1)&#39&#39",
+  "length": 36,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "(https://x.com/a/status/1)@user_name_1.@bobéa#b#1",
+  "length": 48,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "worlde.g.🇹🇷https://x.com",
+  "length": 34,
+  "urls": [
+   "https://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://a.com.★",
+  "length": 26,
+  "urls": [
+   "https://a.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@userhttp://localhost:3000",
+  "length": 26,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "http://localhost:3000#1a—👍🏽",
+  "length": 27,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "مرحبا#1👍🏽🇹🇷#1#1",
+  "length": 15,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "éПривет",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n—",
+  "length": 2,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "world❤️",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "Привет👨‍👩‍👧U.S.Av1.2.3a/b.comhttps://x.com",
+  "length": 39,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "©hello",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "한국어—",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a@b.comfoo.com-bar",
+  "length": 18,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "e.g.v1.2.3\n@user",
+  "length": 16,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com-barhttps://a.com.",
+  "length": 25,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "v1.2.3①",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "😀example.co",
+  "length": 25,
+  "urls": [
+   "example.co"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "ığüşöçv1.2.3#1a👍🏽",
+  "length": 17,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "مرحباhttps://example.com/a_(b)?x=1&y=2,©(https://x.com/a/status/1)한국어👍🏽",
+  "length": 63,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2",
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n\ne.g.v1.2.3https://a.com.",
+  "length": 26,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "it’shttp://localhost:3000http://localhost:3000hellohelloe.g.",
+  "length": 60,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "©①",
+  "length": 3,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://a.com.™",
+  "length": 26,
+  "urls": [
+   "https://a.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "_foo.comhttps://example.com/a_(b)?x=1&y=2,&#39#️⃣",
+  "length": 48,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🇹🇷http://localhost:3000",
+  "length": 23,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "©™hellofoo.io/x",
+  "length": 26,
+  "urls": [
+   "hellofoo.io/x"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "##xa@b.comhttp://localhost:3000$TSLAığüşöç★",
+  "length": 44,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "xa"
+  ]
+ },
+ {
+  "text": "#tagПривет한국어 ##x“quoted”#Türkçe",
+  "length": 35,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "tagПривет한국어",
+   "x",
+   "Türkçe"
+  ]
+ },
+ {
+  "text": "éhttps://x.com",
+  "length": 24,
+  "urls": [
+   "https://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1test.com/a/b.©a/b.com",
+  "length": 23,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "1test"
+  ]
+ },
+ {
+  "text": "❤️🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com-barمرحباtest.com/a/b.www.site.org",
+  "length": 39,
+  "urls": [
+   "test.com/a/b.www.site.org"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👍🏽—",
+  "length": 3,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#tag#1a",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "éمرحبا“quoted”test.com/a/b.",
+  "length": 38,
+  "urls": [
+   "test.com/a/b"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a#bfoo.com-barexample.co#1a",
+  "length": 27,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "test.com/a/b.http://localhost:3000",
+  "length": 23,
+  "urls": [
+   "test.com/a/b.http://localhost:3000"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "$TSLAمرحباnode.jsığüşöç…\n\n",
+  "length": 27,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n\né1️⃣❤️★file.txt",
+  "length": 17,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "v1.2.3\n\nfoo.com,bar🇹🇷",
+  "length": 37,
+  "urls": [
+   "foo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "❤️—Привет(https://x.com/a/status/1)https://a.com.مرحبا",
+  "length": 63,
+  "urls": [
+   "https://x.com/a/status/1",
+   "https://a.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "www.site.orghttps://t.co/AbC123",
+  "length": 46,
+  "urls": [
+   "www.site"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "##xمرحبا—日本語\n\nfoo.com,bar",
+  "length": 44,
+  "urls": [
+   "foo.com"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "xمرحبا"
+  ]
+ },
+ {
+  "text": "https://sub.my-site.co.uk/p?q=1#frag!①world@user_name_1",
+  "length": 43,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "日本語hello",
+  "length": 11,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user_name_1(https://x.com/a/status/1)",
+  "length": 37,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "\n\nexample.co",
+  "length": 25,
+  "urls": [
+   "example.co"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "##x★foo.io/xhttps://t.co/AbC123",
+  "length": 28,
+  "urls": [
+   "foo.io/xhttps://t.co/AbC123"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "a@b.com@toolongusername123",
+  "length": 26,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://example.com/a_(b)?x=1&y=2,Привет",
+  "length": 30,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "U.S.A#1aworld(https://x.com/a/status/1)https://example.com/a_(b)?x=1&y=2,™",
+  "length": 64,
+  "urls": [
+   "https://x.com/a/status/1",
+   "https://example.com/a_(b)?x=1&y=2"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://sub.my-site.co.uk/p?q=1#frag!worldhttps://x.comığüşöç",
+  "length": 29,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag!worldhttps://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "مرحبا①#1a#b①http://localhost:3000",
+  "length": 35,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a@b.com&#39",
+  "length": 11,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "①#1",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user_name_1file.txtwww.site.org_foo.com",
+  "length": 40,
+  "urls": [],
+  "mentions": [
+   "user_name_1file"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "-foo.comtwigor.com/tools/v1.2.3file.txt",
+  "length": 39,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#️⃣it’s",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "한국어a#b",
+  "length": 9,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "file.txt$TSLA👨‍👩‍👧file.txt👨‍👩‍👧#1a",
+  "length": 28,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "1a"
+  ]
+ },
+ {
+  "text": "foo.com-bar@toolongusername123.@bobexample.co##x(https://x.com/a/status/1)",
+  "length": 73,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [
+   "bobexample"
+  ],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "😀foo.com-barhttps://example.com/a_(b)?x=1&y=2,v1.2.3",
+  "length": 53,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user👍🏽",
+  "length": 7,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "1️⃣node.js😀🇹🇷#1a“quoted”",
+  "length": 24,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "1a"
+  ]
+ },
+ {
+  "text": "#Türkçe\ntest.com/a/b.https://sub.my-site.co.uk/p?q=1#frag!##x(https://x.com/a/status/1)",
+  "length": 32,
+  "urls": [
+   "test.com/a/b.https://sub.my-site.co.uk/p?q=1#frag!##x(https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "Türkçe"
+  ]
+ },
+ {
+  "text": "world😀",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "e.g._foo.comwww.site.org🏴󠁧󠁢󠁥󠁮󠁧󠁿🇹🇷é",
+  "length": 29,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@userığüşöçworldığüşöçhttp://localhost:3000e.g.",
+  "length": 47,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿ığüşöç",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "ığüşöçnode.js",
+  "length": 13,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://x.com#1",
+  "length": 25,
+  "urls": [
+   "https://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "world™",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "مرحبا😀\n\nhttps://sub.my-site.co.uk/p?q=1#frag!v1.2.3##x",
+  "length": 32,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag!v1.2.3##x"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com-barhttps://x.comПривет(https://x.com/a/status/1)it’sfile.txt",
+  "length": 67,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "©#️⃣",
+  "length": 3,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "e.g.$TSLA\nhttps://sub.my-site.co.uk/p?q=1#frag!",
+  "length": 34,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "★™",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": ".@bob&#39@toolongusername123한국어",
+  "length": 34,
+  "urls": [],
+  "mentions": [
+   "bob"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "😀.@bob#1ait’s#1awww.site.org",
+  "length": 29,
+  "urls": [],
+  "mentions": [
+   "bob"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧#️⃣한국어1️⃣",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user_name_1@userworld😀",
+  "length": 24,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "™##x",
+  "length": 5,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "@user❤️$TSLAworld@userhttps://x.com",
+  "length": 35,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿\n#Türkçe™",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "Türkçe"
+  ]
+ },
+ {
+  "text": "…🇹🇷https://sub.my-site.co.uk/p?q=1#frag!★❤️twigor.com/tools/",
+  "length": 55,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag",
+   "twigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\na#bit’s👨‍👩‍👧@userhttps://a.com.",
+  "length": 29,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com,barfoo.com,bar",
+  "length": 51,
+  "urls": [
+   "foo.com",
+   "barfoo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "مرحباnode.js👨‍👩‍👧👍🏽",
+  "length": 16,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "node.js👨‍👩‍👧https://a.com.(https://x.com/a/status/1)#1a@user",
+  "length": 66,
+  "urls": [
+   "https://a.com",
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "1a"
+  ]
+ },
+ {
+  "text": "node.jsığüşöçév1.2.3",
+  "length": 20,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com-barمرحبا#1node.js",
+  "length": 25,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.io/xa@b.comé#️⃣http://localhost:3000it’s",
+  "length": 52,
+  "urls": [
+   "foo.io/xa@b.comé#"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\né#Türkçe#tag",
+  "length": 13,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user_name_1©👍🏽—",
+  "length": 16,
+  "urls": [],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "…https://sub.my-site.co.uk/p?q=1#frag!",
+  "length": 26,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "ığüşöçhello👍🏽node.js",
+  "length": 20,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "😀_foo.com@user👍🏽e.g.e.g.",
+  "length": 25,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://example.com/a_(b)?x=1&y=2,日本語foo.com,bar.@bob©U.S.A",
+  "length": 68,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2",
+   "foo.com"
+  ],
+  "mentions": [
+   "bob"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "😀worldtest.com/a/b.foo.com-bar##xnode.js",
+  "length": 25,
+  "urls": [
+   "worldtest.com/a/b.foo.com-bar##xnode.js"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "example.cowww.site.org한국어ığüşöçhttps://x.com“quoted”",
+  "length": 66,
+  "urls": [
+   "example.cowww.site.org",
+   "https://x.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "©™★file.txthttps://sub.my-site.co.uk/p?q=1#frag!@user",
+  "length": 55,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "$TSLAa#b@user#1a",
+  "length": 16,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "日本語-foo.comnode.js👍🏽example.co##x",
+  "length": 49,
+  "urls": [
+   "example.co"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "@user_foo.com",
+  "length": 13,
+  "urls": [],
+  "mentions": [
+   "user_foo"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "#️⃣world★https://example.com/a_(b)?x=1&y=2,#️⃣it’s",
+  "length": 40,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2,#"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#️⃣https://example.com/a_(b)?x=1&y=2,",
+  "length": 26,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://x.come.g.",
+  "length": 17,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\nwww.site.org-foo.comtwigor.com/tools/",
+  "length": 24,
+  "urls": [
+   "www.site.org-foo.comtwigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "①©",
+  "length": 3,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a@b.comnode.js",
+  "length": 14,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "v1.2.3##x",
+  "length": 9,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "node.js🇹🇷foo.io/xhttp://localhost:3000foo.com,bar—",
+  "length": 33,
+  "urls": [
+   "foo.io/xhttp://localhost:3000foo.com,bar"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "😀…@userfile.txt",
+  "length": 17,
+  "urls": [],
+  "mentions": [
+   "userfile"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "“quoted”foo.com,barfoo.com,bar(https://x.com/a/status/1)",
+  "length": 84,
+  "urls": [
+   "foo.com",
+   "barfoo.com",
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#tag“quoted”™foo.io/x",
+  "length": 37,
+  "urls": [
+   "foo.io/x"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "tag"
+  ]
+ },
+ {
+  "text": "_foo.com한국어(https://x.com/a/status/1)#1https://t.co/AbC123#1",
+  "length": 62,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://sub.my-site.co.uk/p?q=1#frag!👍🏽",
+  "length": 26,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "node.js—https://example.com/a_(b)?x=1&y=2,1️⃣##xمرحبا",
+  "length": 43,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2,1"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "xمرحبا"
+  ]
+ },
+ {
+  "text": "©http://localhost:3000",
+  "length": 22,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "-foo.com™http://localhost:3000foo.com-bara/b.come.g.",
+  "length": 53,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "hello##x#tagПривет",
+  "length": 18,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1ahttps://sub.my-site.co.uk/p?q=1#frag!👨‍👩‍👧www.site.orghttps://a.com.##x",
+  "length": 86,
+  "urls": [
+   "www.site"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "ığüşöç\n\n#Türkçe©",
+  "length": 16,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "Türkçe"
+  ]
+ },
+ {
+  "text": "“quoted”http://localhost:3000.@bobfoo.io/x1️⃣#️⃣",
+  "length": 46,
+  "urls": [],
+  "mentions": [
+   "bobfoo"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "#tag$TSLAtwigor.com/tools/twigor.com/tools/1️⃣$TSLA",
+  "length": 50,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "tag"
+  ]
+ },
+ {
+  "text": "\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿★©…#1a",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "1a"
+  ]
+ },
+ {
+  "text": "&#39@user_name_1https://t.co/AbC123a/b.com#1#tag",
+  "length": 48,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "e.g.@user_name_1",
+  "length": 16,
+  "urls": [],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "twigor.com/tools/🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "length": 25,
+  "urls": [
+   "twigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com-barv1.2.3",
+  "length": 17,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "(https://x.com/a/status/1)🇹🇷#️⃣#1a",
+  "length": 32,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "file.txt😀",
+  "length": 10,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "™test.com/a/b.#1a™",
+  "length": 27,
+  "urls": [
+   "test.com/a/b.#1a"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "1️⃣ığüşöçfile.txt①日本語&#39",
+  "length": 28,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "example.cov1.2.3",
+  "length": 16,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user_name_1e.g.@user_name_1한국어",
+  "length": 34,
+  "urls": [],
+  "mentions": [
+   "user_name_1e",
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "$TSLA한국어file.txtit’s",
+  "length": 23,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a#btest.com/a/b.",
+  "length": 16,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "twigor.com/tools/é",
+  "length": 23,
+  "urls": [
+   "twigor.com/tools/é"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "★https://sub.my-site.co.uk/p?q=1#frag!foo.com-bar★https://a.com.🇹🇷",
+  "length": 53,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag!foo.com-bar",
+   "https://a.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "_foo.com#tag",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "www.site.orghttps://sub.my-site.co.uk/p?q=1#frag!http://localhost:3000file.txt",
+  "length": 93,
+  "urls": [
+   "www.site"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "http://localhost:3000🏴󠁧󠁢󠁥󠁮󠁧󠁿@toolongusername123@userworldhello",
+  "length": 57,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a@b.com##x",
+  "length": 10,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "…#Türkçe™★",
+  "length": 13,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "Türkçe"
+  ]
+ },
+ {
+  "text": "(https://x.com/a/status/1)Привет©https://a.com.مرحباé",
+  "length": 62,
+  "urls": [
+   "https://x.com/a/status/1",
+   "https://a.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "★https://a.com.@user_name_1©",
+  "length": 39,
+  "urls": [
+   "https://a.com"
+  ],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "#tag-foo.com",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "tag"
+  ]
+ },
+ {
+  "text": "node.js@toolongusername123ığüşöç🇹🇷👨‍👩‍👧🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "length": 38,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "مرحبا#Türkçenode.jshttps://a.com.foo.io/x“quoted”",
+  "length": 49,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "node.jsnode.js-foo.com😀",
+  "length": 25,
+  "urls": [
+   "node.jsnode.js-foo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a/b.com&#39test.com/a/b.hello",
+  "length": 29,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a/b.com@user",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧twigor.com/tools/",
+  "length": 25,
+  "urls": [
+   "twigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "U.S.A&#39#1https://a.com.",
+  "length": 25,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "test.com/a/b.v1.2.3",
+  "length": 23,
+  "urls": [
+   "test.com/a/b.v1.2.3"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#️⃣(https://x.com/a/status/1)",
+  "length": 27,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "test.com/a/b.foo.io/xhttps://t.co/AbC123it’sa/b.com#️⃣",
+  "length": 34,
+  "urls": [
+   "test.com/a/b.foo.io/xhttps://t.co/AbC123it"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "😀Приветمرحبا\n$TSLA",
+  "length": 19,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🇹🇷\nhttps://example.com/a_(b)?x=1&y=2,e.g.#tag#️⃣",
+  "length": 30,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2,e.g.#tag#"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "node.js★",
+  "length": 9,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "★🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "&#39world1️⃣ığüşöç",
+  "length": 17,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "&#39👨‍👩‍👧.@bob_foo.com@toolongusername123#1",
+  "length": 40,
+  "urls": [],
+  "mentions": [
+   "bob_foo"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿#1a",
+  "length": 5,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "1a"
+  ]
+ },
+ {
+  "text": "©#1★e.g.",
+  "length": 9,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿#️⃣—a/b.com",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://sub.my-site.co.uk/p?q=1#frag!&#39file.txt😀",
+  "length": 25,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag!&#39file.txt"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\ntest.com/a/b.",
+  "length": 25,
+  "urls": [
+   "test.com/a/b"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🇹🇷—",
+  "length": 3,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1a#tag",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "e.g.-foo.com",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "…\n\nhttps://a.com.1️⃣U.S.A★",
+  "length": 37,
+  "urls": [
+   "https://a.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "©ığüşöç",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "_foo.comhttp://localhost:3000example.cofoo.com,bar&#391️⃣",
+  "length": 58,
+  "urls": [
+   "3000example.cofoo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#TürkçeU.S.A👍🏽node.js",
+  "length": 21,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "TürkçeU"
+  ]
+ },
+ {
+  "text": "@user_name_1™https://example.com/a_(b)?x=1&y=2,hello",
+  "length": 37,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2,hello"
+  ],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "_foo.com👍🏽a#b🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "length": 15,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://example.com/a_(b)?x=1&y=2,https://t.co/AbC123",
+  "length": 23,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2,https://t.co/AbC123"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿foo.com-bar❤️@toolongusername123ığüşöçnode.js",
+  "length": 47,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.com,barfoo.com,bar🏴󠁧󠁢󠁥󠁮󠁧󠁿🇹🇷",
+  "length": 55,
+  "urls": [
+   "foo.com",
+   "barfoo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "…(https://x.com/a/status/1)@user1️⃣",
+  "length": 34,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [
+   "user1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "node.js™™_foo.comhttps://a.com.…",
+  "length": 35,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "hellohttps://x.comfoo.com,bara/b.com",
+  "length": 36,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "ığüşöç_foo.com",
+  "length": 14,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "™node.js👍🏽한국어##x👍🏽",
+  "length": 22,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "v1.2.3…#️⃣@toolongusername123@toolongusername123❤️",
+  "length": 50,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a#b\n",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "★—foo.com-bar@user_name_1",
+  "length": 26,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n#1ahelloworldé™",
+  "length": 17,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "1ahelloworldé"
+  ]
+ },
+ {
+  "text": "©file.txt##xa#b",
+  "length": 15,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👍🏽node.js",
+  "length": 9,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1a$TSLAworld❤️foo.com,barığüşöç",
+  "length": 48,
+  "urls": [
+   "foo.com"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "1a"
+  ]
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿@user—(https://x.com/a/status/1)",
+  "length": 33,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "&#39twigor.com/tools/",
+  "length": 21,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "helloe.g.1️⃣a#be.g.(https://x.com/a/status/1)",
+  "length": 43,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿&#39",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "é&#39مرحباit’s",
+  "length": 14,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@toolongusername123éa@b.com\n\n",
+  "length": 29,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "v1.2.3…",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n\nfoo.io/x1️⃣①#1av1.2.3",
+  "length": 40,
+  "urls": [
+   "foo.io/x1"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "1av1"
+  ]
+ },
+ {
+  "text": "#️⃣@user",
+  "length": 7,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "_foo.comfoo.io/xhttps://t.co/AbC123e.g.",
+  "length": 39,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1twigor.com/tools/",
+  "length": 19,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "1twigor"
+  ]
+ },
+ {
+  "text": "#1ahttps://a.com.@user👍🏽$TSLA$TSLA",
+  "length": 34,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "👍🏽hello한국어👍🏽…https://example.com/a_(b)?x=1&y=2,",
+  "length": 41,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "ığüşöça@b.com",
+  "length": 13,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "日本語file.txt-foo.comtest.com/a/b.",
+  "length": 30,
+  "urls": [
+   "file.txt-foo.comtest.com/a/b"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "“quoted”https://a.com.",
+  "length": 32,
+  "urls": [
+   "https://a.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "_foo.com\n\nПриветПриветa@b.com$TSLA",
+  "length": 34,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a#bexample.co👨‍👩‍👧🏴󠁧󠁢󠁥󠁮󠁧󠁿👍🏽@user",
+  "length": 24,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "한국어a@b.comtwigor.com/tools/.@bob😀한국어",
+  "length": 43,
+  "urls": [],
+  "mentions": [
+   "bob"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "world@toolongusername123",
+  "length": 24,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "éfile.txt",
+  "length": 9,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1a##xwww.site.orghttps://a.com.",
+  "length": 32,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "xwww"
+  ]
+ },
+ {
+  "text": "\n\n&#39🇹🇷❤️",
+  "length": 10,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "©@user_name_1https://sub.my-site.co.uk/p?q=1#frag!“quoted”@user\n\n",
+  "length": 65,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": ".@bob-foo.com",
+  "length": 13,
+  "urls": [],
+  "mentions": [
+   "bob"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "🇹🇷hello한국어❤️node.jsfoo.com-bar",
+  "length": 33,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "™★🇹🇷مرحباa/b.comhttps://example.com/a_(b)?x=1&y=2,",
+  "length": 52,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#️⃣★",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "…a#btwigor.com/tools/world🇹🇷it’s",
+  "length": 33,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#Türkçea#b##xworld@toolongusername123a@b.com",
+  "length": 44,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "xworld"
+  ]
+ },
+ {
+  "text": "#Türkçe日本語日本語#️⃣foo.com,barhttps://a.com.",
+  "length": 62,
+  "urls": [
+   "foo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧##x한국어#tag",
+  "length": 15,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "_foo.comhttps://sub.my-site.co.uk/p?q=1#frag!https://a.com.\n\n",
+  "length": 61,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1(https://x.com/a/status/1)http://localhost:3000🇹🇷",
+  "length": 50,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a#bhttps://t.co/AbC123“quoted”😀twigor.com/tools/★",
+  "length": 57,
+  "urls": [
+   "twigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "v1.2.3😀©…",
+  "length": 11,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "—https://x.comtest.com/a/b.👨‍👩‍👧",
+  "length": 27,
+  "urls": [
+   "https://x.comtest.com/a/b"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "한국어#Türkçe@user_name_1#1https://example.com/a_(b)?x=1&y=2,(https://x.com/a/status/1)",
+  "length": 87,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "(https://x.com/a/status/1)@user",
+  "length": 30,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "مرحبا👨‍👩‍👧@user_name_1#tag",
+  "length": 23,
+  "urls": [],
+  "mentions": [
+   "user_name_1"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "#️⃣https://x.com@user_name_1@toolongusername123مرحباığüşöç",
+  "length": 57,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "😀http://localhost:3000U.S.A.@bob日本語#Türkçe",
+  "length": 46,
+  "urls": [],
+  "mentions": [
+   "bob"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "🇹🇷Привет",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿world##x1️⃣❤️node.js",
+  "length": 21,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "x1️⃣"
+  ]
+ },
+ {
+  "text": "file.txt™Приветhttp://localhost:3000##xfoo.com,bar",
+  "length": 51,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "xfoo"
+  ]
+ },
+ {
+  "text": "①&#39",
+  "length": 6,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "™twigor.com/tools/",
+  "length": 25,
+  "urls": [
+   "twigor.com/tools/"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "twigor.com/tools/it’s",
+  "length": 25,
+  "urls": [
+   "twigor.com/tools/it"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "-foo.com#tag",
+  "length": 12,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "node.js…https://sub.my-site.co.uk/p?q=1#frag!™",
+  "length": 35,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "it’s©",
+  "length": 5,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://sub.my-site.co.uk/p?q=1#frag!foo.com,barhello👍🏽a#b_foo.com",
+  "length": 36,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag!foo.com,barhello"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "مرحباfoo.com,bar",
+  "length": 32,
+  "urls": [
+   "foo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "_foo.com1️⃣",
+  "length": 10,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "(https://x.com/a/status/1)U.S.A",
+  "length": 30,
+  "urls": [
+   "https://x.com/a/status/1"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "éfoo.com,bar",
+  "length": 28,
+  "urls": [
+   "foo.com"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://example.com/a_(b)?x=1&y=2,test.com/a/b.#️⃣v1.2.3",
+  "length": 33,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2,test.com/a/b.#"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a/b.com@toolongusername123",
+  "length": 26,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "مرحباhttps://sub.my-site.co.uk/p?q=1#frag!日本語#1a",
+  "length": 38,
+  "urls": [
+   "https://sub.my-site.co.uk/p?q=1#frag"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "日本語-foo.com@user#1a\n🇹🇷",
+  "length": 25,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "test.com/a/b.hello",
+  "length": 23,
+  "urls": [
+   "test.com/a/b.hello"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "#1★",
+  "length": 4,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "world…©https://t.co/AbC123",
+  "length": 31,
+  "urls": [
+   "https://t.co/AbC123"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "éfoo.io/x",
+  "length": 24,
+  "urls": [
+   "foo.io/x"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "example.co#1 file.txta#b",
+  "length": 37,
+  "urls": [
+   "example.co"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "world👨‍👩‍👧",
+  "length": 7,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "Привет★🇹🇷é",
+  "length": 11,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "test.com/a/b.$TSLA\n\n#1",
+  "length": 27,
+  "urls": [
+   "test.com/a/b.$TSLA"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧a@b.comtest.com/a/b.v1.2.3",
+  "length": 28,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "www.site.orghttps://sub.my-site.co.uk/p?q=1#frag!™한국어🏴󠁧󠁢󠁥󠁮󠁧󠁿#1a",
+  "length": 77,
+  "urls": [
+   "www.site"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "1a"
+  ]
+ },
+ {
+  "text": "foo.io/x(https://x.com/a/status/1)",
+  "length": 23,
+  "urls": [
+   "foo.io/x(https://x.com/a/status/1)"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "file.txthttps://example.com/a_(b)?x=1&y=2,",
+  "length": 42,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "a@b.com\n",
+  "length": 8,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n-foo.com",
+  "length": 9,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "##x★example.cohellohttps://sub.my-site.co.uk/p?q=1#frag!日本語",
+  "length": 63,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "“quoted”@user",
+  "length": 13,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": []
+ },
+ {
+  "text": "👨‍👩‍👧①foo.com-bar“quoted”",
+  "length": 23,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "www.site.orgé",
+  "length": 24,
+  "urls": [
+   "www.site.org"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿example.co##x…",
+  "length": 30,
+  "urls": [
+   "example.co"
+  ],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "مرحبا™1️⃣test.com/a/b.©https://t.co/AbC123",
+  "length": 57,
+  "urls": [
+   "test.com/a/b",
+   "https://t.co/AbC123"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "@user##x",
+  "length": 8,
+  "urls": [],
+  "mentions": [
+   "user"
+  ],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "a/b.comit’s",
+  "length": 11,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "—example.co",
+  "length": 24,
+  "urls": [
+   "example.co"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "\n\nfile.txta@b.com_foo.comv1.2.3#️⃣",
+  "length": 33,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "日本語#Türkçe😀@user_name_1@toolongusername123it’s",
+  "length": 50,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "v1.2.3👨‍👩‍👧①https://x.comhttps://a.com.##x“quoted”",
+  "length": 48,
+  "urls": [],
+  "mentions": [],
+  "hashtags": [
+   "x"
+  ]
+ },
+ {
+  "text": "https://example.com/a_(b)?x=1&y=2,日本語hello👍🏽①U.S.A",
+  "length": 44,
+  "urls": [
+   "https://example.com/a_(b)?x=1&y=2"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "foo.io/x#️⃣",
+  "length": 27,
+  "urls": [
+   "foo.io/x#"
+  ],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "https://x.comhttps://sub.my-site.co.uk/p?q=1#frag!it’s\n\nnode.jsığüşöç",
+  "length": 69,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ },
+ {
+  "text": "ığüşöç#tag",
+  "length": 10,
+  "urls": [],
+  "mentions": [],
+  "hashtags": []
+ }
+]

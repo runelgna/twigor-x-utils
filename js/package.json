@@ -1,0 +1,44 @@
+{
+  "name": "twigor-x-utils",
+  "version": "0.1.0",
+  "description": "X (Twitter) helpers with no dependencies: post ID to date, weighted character count, thread splitting, link parsing and share links.",
+  "keywords": ["twitter", "x", "tweet", "snowflake", "character-count", "thread", "tweet-id", "intent"],
+  "homepage": "https://twigor.com/tools/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/runelgna/twigor-x-utils.git",
+    "directory": "js"
+  },
+  "bugs": "https://github.com/runelgna/twigor-x-utils/issues",
+  "license": "MIT",
+  "author": "Twigor (https://twigor.com/)",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./src/index.d.ts",
+        "default": "./src/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": ["src", "dist"],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "esbuild src/index.js --bundle --platform=neutral --target=es2020 --format=cjs --outfile=dist/index.cjs && node -e \"fs.copyFileSync('src/index.d.ts','dist/index.d.cts')\"",
+    "test": "node --test",
+    "prepack": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
